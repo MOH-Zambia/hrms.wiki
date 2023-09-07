@@ -1,15 +1,12 @@
-OrangeHRM
+Human Resource Management System (HRMS)
   - [[Home]]
-  - [[Development]]
   - [Getting Started](Getting-started)
   - [Release Note](Release-Note)
-  - [How to Install via Docker image](How-to-Install-via-Docker-image)
-  - [Installation Guide (Web)](Installation-Guide-(Web))
-  - [REST API](REST-API)
-
-[[OrangeHRM-5X]]
   - [Introduction](OrangeHRM-5X#introduction)
+  - [Installation Guide (Web)](Installation-Guide-(Web))
+  - [How to Install via Docker image](How-to-Install-via-Docker-image)
   - [Architecture](OrangeHRM-5X#architecture)
+  - [[Development]]
   - [Development Guide](5.x-development-guide)
+  - [REST API](REST-API)
   - [Advanced Guide](5.x-advanced-guide)
-  - [Definition of Done](5.x-Definition-of-Done)
