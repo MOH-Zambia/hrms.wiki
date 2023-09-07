@@ -6,7 +6,6 @@ Human Resource Management System (HRMS)
   - [Installation Guide (Web)](Installation-Guide-(Web))
   - [How to Install via Docker image](How-to-Install-via-Docker-image)
   - [Architecture](OrangeHRM-5X#architecture)
-  - [[Development]]
   - [Development Guide](5.x-development-guide)
   - [REST API](REST-API)
   - [Advanced Guide](5.x-advanced-guide)
