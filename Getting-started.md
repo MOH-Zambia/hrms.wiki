@@ -90,3 +90,4 @@ Recommended Browsers
 
     Mozilla Firefox 12.
     Microsoft® Internet Explorer 9.
+

@@ -1,4 +1,4 @@
-## OrangeHRM team is excited to see the community collaboration 
+## HRMS team is excited to see the community collaboration 
 
 ## What you have to do
   - Create a forked repository
@@ -7,7 +7,7 @@
 git checkout -b {your-feature-branch} origin/develop
 ```
   - Once it done, create a pull request for develop branch in main repository
-  - OrangeHRM team will check your request and if there are no issues, it will be merged
+  - HRMS team will check your request and if there are no issues, it will be merged
 
 ## Issue Tracking 
 
